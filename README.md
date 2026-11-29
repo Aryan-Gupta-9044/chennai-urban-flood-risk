@@ -158,8 +158,5 @@ Before committing or publishing:
 5. Keep documentation claims consistent with evidence statuses.
 6. Do not commit, push or merge without project-owner approval.
 
-## Team responsibilities
-
-## Status language
 
 Use `NOT STARTED`, `IN PROGRESS`, `BLOCKED`, `READY FOR REVIEW`, `ACCEPTED`, `ACCEPTED WITH QUALIFICATIONS`, `REJECTED`, `SUPERSEDED`, and `UNVERIFIED` precisely. A reported completion is not accepted until its evidence is reviewed.
